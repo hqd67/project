@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>University Booking</h2>
+    <nav>
+        <a href="index.html">Rooms</a>
+        <span id="auth-links"></span>
+    </nav>
+</header>
+
+<div class="container">
+    <h3>Login</h3>
+    <form id="form">
+        <input id="username" placeholder="Username" required>
+        <input id="password" type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+<script type="module" src="js/login.js"></script>
+<script type="module">
+import { renderAuthLinks, logout } from "./js/auth.js";
+window.logout = logout;
+renderAuthLinks();
+</script>
+
+</body>
+</html>

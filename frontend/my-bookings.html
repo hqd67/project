@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h2>University Booking</h2>
+    <nav>
+        <a href="index.html">Rooms</a>
+        <span id="auth-links"></span>
+    </nav>
+</header>
+
+<div class="container">
+    <h3>My Bookings</h3>
+    <div id="list"></div>
+</div>
+
+<script type="module" src="js/my-bookings.js"></script>
+<script type="module">
+import { renderAuthLinks, logout } from "./js/auth.js";
+window.logout = logout;
+renderAuthLinks();
+</script>
+
+</body>
+</html>
